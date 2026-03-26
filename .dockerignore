@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker
+docker-compose.yml
+docker-compose.yaml
+.docker
+.dockerignore
+
+# Byte-compiled / optimized / DLL files
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+.env
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea
+.vscode/
+*.swp
+*.swo
+
+# Testing
+test_file.txt
+tst.py
+tst2.py
+
+# Logs
+*.log
+
+# Misc
+.pytest_cache/
+.mypy_cache/
